@@ -39,6 +39,6 @@ Bộ tài liệu mô tả website e-commerce WordPress + WooCommerce ở môi tr
 
 - Website dev: https://e-commerce-dev.hoctest.com/
 - Website production: https://e-commerce.hoctest.com/
-- Hướng dẫn cho AI agent: [../AGENTS.md](../AGENTS.md)
+- Quy tắc bắt buộc cho AI agent: [../AGENTS.md](../AGENTS.md)
 - Quy ước viết test case: [quy-tac-tc.md](quy-tac-tc.md)
 - Test case hiện có: [../testcases/blog-tc.md](../testcases/blog-tc.md)

@@ -55,6 +55,6 @@
 
 ## Tài liệu liên quan
 
-- [README.md](README.md) — mục lục toàn bộ tài liệu
+- [AGENTS.md](AGENTS.md) — mục lục toàn bộ tài liệu
 - [catalog-shop.md](catalog-shop.md) và [product-detail.md](product-detail.md) — danh mục, sản phẩm
 - [cart-checkout.md](cart-checkout.md) và [api-reference.md](api-reference.md) — giỏ hàng, checkout, REST API

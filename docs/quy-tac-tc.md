@@ -77,6 +77,6 @@
 
 ## Tài liệu liên quan
 
-- [README.md](README.md) — mục lục tài liệu
+- [AGENTS.md](AGENTS.md) — mục lục tài liệu
 - [blog.md](blog.md) — đặc tả module Blog
 - [../testcases/blog-tc.md](../testcases/blog-tc.md) — ví dụ TC theo quy ước này
